@@ -1,0 +1,1 @@
+By this analysis all the unknown parameters are found and shown by diagram in pdf file , their variations are also clear by parametric study. This kind of simulation make our theoretical knowledge more clear
